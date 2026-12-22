@@ -1,0 +1,23 @@
+# 大体积媒体（按需用 scripts/fetch_media.py 拉取）
+养生功法/media/v3_video/
+养生功法/media/v3_frames/
+养生功法/media/food_images/
+养生功法/media/food_recipe_images/
+100本愺照片/藥材照片/
+100本愺照片/药材照片/
+100本愺照片/食材照片/
+100本愺照片/食疗成品照片/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+ocr_env/
+
+# 临时与产物
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+*.log
