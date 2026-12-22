@@ -10,7 +10,7 @@
 
 数据驱动：换病例只复制一份 delivery.json 改字段，本脚本不变。
   python3 scripts/build_final_delivery.py <病例.delivery.json>
-不传参数则默认读 病例档案/20261203_小儿眼胞痰核.delivery.json
+不传参数则默认读 病例档案/_交付配置模板.delivery.json
 
 数据源：
   - <病例>.delivery.json（中药方案结构化正文 + 病例指针 + 证型/功法配置）
@@ -21,7 +21,7 @@
   - 养生功法/media/food_manifest.json（食材实拍 58 + 食疗成品 101）
   - 养生功法/media/v3_manifest.json（29 条全长有声功法视频 + 290 张抽帧）
 输出：delivery.json 里 out 指定的 HTML。
-执行细节见 scripts/最终交付媒体填充_执行步骤.md。
+实现见本脚本各媒体加载与渲染函数。
 """
 import json, os, sys, html, datetime, glob, urllib.parse
 
@@ -32,7 +32,7 @@ HERB_MANIFEST = os.path.join(BASE, "100本愺照片", "herb_manifest.json")
 FOOD_MANIFEST = os.path.join(BASE, "养生功法", "media", "food_manifest.json")
 V3_MANIFEST = os.path.join(BASE, "养生功法", "media", "v3_manifest.json")
 V3_ROOT = os.path.join(BASE, "养生功法")
-DEFAULT_CFG = os.path.join(BASE, "病例档案", "20261203_小儿眼胞痰核.delivery.json")
+DEFAULT_CFG = os.path.join(BASE, "病例档案", "_交付配置模板.delivery.json")
 
 def esc(s):
     return html.escape(str(s) if s is not None else "")

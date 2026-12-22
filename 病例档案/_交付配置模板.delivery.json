@@ -1,0 +1,33 @@
+{
+  "_说明": "v5 三方案整合交付配置模板。复制本文件改字段即可，脚本不变。",
+  "case_json": "病例档案/<case_id>.json",
+  "out": "病例档案/<case_id>_问诊交付.html",
+  "title": "<病名（证型）> · 问诊交付",
+  "subtitle_line": "中药调理方案 · 食补方案 · 功法方案",
+  "hero_meta_extra": "视觉定位：<本/标/兼证型>",
+  "footer_name": "<病名（证型）>",
+  "zheng_keys": [
+    "<证型key>"
+  ],
+  "gongfa_names": [
+    "八段锦"
+  ],
+  "recommended_versions": {
+    "八段锦": "国家体育总局·健身气功八段锦标准版"
+  },
+  "zhongyao": {
+    "subtitle": "内服外治医理 · 逐页溯源",
+    "cards": [],
+    "core_warning": "须执业医师面诊开方",
+    "pathology": {
+      "summary": "",
+      "steps": [],
+      "closing": ""
+    },
+    "eye_ok": [],
+    "eye_ban": [],
+    "warm_compress": "",
+    "watch": [],
+    "honest": ""
+  }
+}

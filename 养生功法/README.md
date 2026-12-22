@@ -10,7 +10,7 @@
 |---|---|---|
 | 功法库 | **108 部功法 / 185 个版本 / 1381 个招式 / 33 类证型** | 同名功法多流派版本全收（八段锦 13 版、六字诀 8 版…） |
 | 食补库 | **18 证型 / 247 食材 / 117 食疗方 / 448 条本草原文引文** | 448 条引文 100% 逐字命中本草经典原文 |
-| 功法实拍（精简后） | **29 条全长有声高清 / 290 张抽帧** | 八段锦 1、八部金刚功内外 2、06 自我按摩与穴位保健 18、10 站桩与桩功 9、鑫成八极拳完整演练 1；详见 `media/视频采集交付说明.md` 第十二节 |
+| 功法实拍（精简后） | **29 条全长有声高清 / 290 张抽帧** | 八段锦 1、八部金刚功内外 2、06 自我按摩与穴位保健 18、10 站桩与桩功 9、鑫成八极拳完整演练 1；详见 `media/v3_manifest.json` |
 | 食补实拍 | **食材 58 张 / 食疗成品 101 张** | `media/food_manifest.json`，18 证型食疗方 100% 命中 |
 | 药材实拍 | **604 味（ok 602）** | `../100本愺照片/herb_manifest.json`，交付时做别名归一 |
 
@@ -32,10 +32,8 @@
 │   ├── food_manifest.json       食材 58 + 食疗 101 图清单
 │   ├── food_images/             食材实拍图
 │   ├── food_recipe_images/      食疗成品图
-│   ├── 视频采集交付说明.md       全采集过程+终态（十三节）
 │   └── 食补图片质检报告.md       食补图名一致性终审记录
 ├── 视频爬取计划.md / 视频采集与转码计划.md   采集期计划留档
-└── 视频终审_新会话交接.md        视觉终审新会话交接说明
 食补方案/
 ├── raw/*.json                   18 证型一手食补数据
 ├── data/shibu_kb.json           食补统一知识库
@@ -71,7 +69,7 @@ python3 食补方案/scripts/build_shibu_kb.py           # 重建食补KB
 python3 scripts/build_final_delivery.py <病例.delivery.json>   # 生成填充全部本地媒体的问诊交付HTML
 ```
 
-`build_final_delivery.py` 按证型读 `食补方案/data/shibu_kb.json` + `养生功法/media/food_manifest.json` + `100本愺照片/herb_manifest.json`，按功法名读 `养生功法/data/gongfa_kb.json` + `养生功法/media/v3_manifest.json`，把药材/食材/食疗实拍图和跟练视频/10 帧抽帧直接填充进交付 HTML。别名归一与渲染细节见 `../scripts/最终交付媒体填充_执行步骤.md`；验收与总口径见 `../输出规范.md` 第十节、`../交付说明_v5.md`。
+`build_final_delivery.py` 按证型读 `食补方案/data/shibu_kb.json` + `养生功法/media/food_manifest.json` + `100本愺照片/herb_manifest.json`，按功法名读 `养生功法/data/gongfa_kb.json` + `养生功法/media/v3_manifest.json`，把药材/食材/食疗实拍图和跟练视频/10 帧抽帧直接填充进交付 HTML。别名归一与渲染细节见 `../scripts/build_final_delivery.py`；验收与总口径见 `../输出规范.md` 第十节、`../交付说明_v5.md`。
 
 **覆盖范围诚实标注**：KB 108 部 / 185 版本为学术知识全量；实拍视频仅精简后 29 条，未命中实拍的功法（六字诀、太极拳、易筋经等）在交付 HTML 中如实标注「本地功法库暂无该功法实拍视频」，绝不假填充。唯一短边<720P 为 seq75 五脏养生桩 544×960（源站上限）。
 

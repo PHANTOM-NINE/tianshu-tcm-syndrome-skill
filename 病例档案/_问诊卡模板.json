@@ -1,6 +1,6 @@
 {
   "_说明": "全身十问的答案卡。首轮弹窗多选后填此卡，喂给 syndrome_rank.py 得本/标/兼排序。symptoms 用 scripts/syndrome_rank.py 里 SYMPTOM_NODES 的标准词。",
-  "case_id": "唯一标识，如 20261207_消瘦手淫",
+  "case_id": "唯一标识，如 <case_id>",
   "主诉": "患者原话",
   "基本信息": "性别/年龄",
   "symptoms": ["消瘦", "体重不增", "耳鸣", "脱发", "乏力"],
